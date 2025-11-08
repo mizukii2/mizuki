@@ -1,2 +1,2 @@
 # mizuki
-miz
+mizuki zuki
